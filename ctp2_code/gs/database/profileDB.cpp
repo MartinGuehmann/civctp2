@@ -210,6 +210,7 @@ ProfileDB::ProfileDB()
     m_rightClickMove                    (FALSE),
     m_continentsMap                     (FALSE),
     m_showTileYields                    (FALSE),
+    m_spreadStarts                      (FALSE),
     m_mapFullResolution                 (FALSE),
     m_autoRenameCities                  (FALSE),
     m_autoOpenCityWindow                (TRUE),
@@ -430,6 +431,7 @@ ProfileDB::ProfileDB()
 	Var("RightClickMove"             , PV_BOOL  , &m_rightClickMove             , NULL);
 	Var("ContinentsMap"              , PV_BOOL  , &m_continentsMap              , NULL);
 	Var("ShowTileYields"             , PV_BOOL  , &m_showTileYields             , NULL);
+	Var("SpreadStarts"               , PV_BOOL  , &m_spreadStarts               , NULL);
 	Var("MapFullResolution"          , PV_BOOL  , &m_mapFullResolution          , NULL);
 
 	Var("AutoSwitchTabs"             , PV_BOOL  , &m_autoSwitchTabs             , NULL);

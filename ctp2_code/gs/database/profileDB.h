@@ -316,6 +316,7 @@ private:
     sint32 m_rightClickMove;
     sint32 m_continentsMap;
     sint32 m_showTileYields;
+    sint32 m_spreadStarts;
     sint32 m_mapFullResolution;
 
     sint32 m_autoRenameCities;
@@ -820,6 +821,7 @@ public:
     BOOL   IsContinentsMap() const              { return m_continentsMap; }
     BOOL   IsShowTileYields() const             { return m_showTileYields; }
     void   SetShowTileYields(BOOL on)           { m_showTileYields = on; }
+    BOOL   IsSpreadStarts() const               { return m_spreadStarts; }
     BOOL   IsMapFullResolution() const          { return m_mapFullResolution; }
     BOOL GetShowEnemyHealth()                   { return m_showEnemyHealth; } //emod3
     BOOL GetDebugAI()                           { return m_debugai; }   //emod3
