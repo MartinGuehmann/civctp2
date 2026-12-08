@@ -702,6 +702,32 @@ str_ldl_MakeThreat					"Fai una minaccia"
 POPUP_GENERIC_ACCEPT					"{player[1].civ_name_plural#ARTICLE_CAP} hanno accettato tutti i termini della tua proposta."
 POPUP_GENERIC_REJECT					"{player[1].civ_name_plural#ARTICLE_CAP} hanno respinto la proposta."
 POPUP_GENERIC_THREAT_REJECT				"{player[1].civ_name_plural#ARTICLE_CAP} hanno resistito alla tua minaccia."
+
+##
+## Why the AI rejected a proposal (shown under the proposal in the response window)
+##
+DIP_REJECT_REASON_GENERIC				"Non ci vedono alcun vantaggio per loro stessi."
+DIP_REJECT_REASON_REGARD				"Non hanno una sufficiente stima di noi."
+DIP_REJECT_REASON_TRUST					"Non si fidano di noi per mantenere la parola data."
+DIP_REJECT_REASON_RECENT_WAR				"I nostri recenti attacchi contro di loro non sono stati dimenticati."
+DIP_REJECT_REASON_WANT_WAR				"Vogliono la guerra con noi, non la pace."
+DIP_REJECT_REASON_INCURSION				"Le nostre truppe si trovano entro i loro confini."
+DIP_REJECT_REASON_ALLIES				"Le nostre alleanze sono in contrasto con le loro."
+DIP_REJECT_REASON_CITY					"Non ci temono abbastanza da cedere una città."
+DIP_REJECT_REASON_CANT_AFFORD				"Non possono permettersi di pagare una cifra così alta."
+DIP_REJECT_REASON_NOTHING_WANTED			"Non abbiamo nulla che desiderino in cambio."
+DIP_REJECT_REASON_VALUE					"Le condizioni costerebbero loro troppo."
+DIP_REJECT_REASON_WANT_MORE				"Vogliono di più da noi in cambio."
+DIP_REJECT_REASON_RECENT_MAP				"Hanno visto la nostra mappa di recente, e la nostra offerta è troppo modesta."
+DIP_REJECT_REASON_NO_PIRACY				"Non stanno saccheggiando le nostre rotte commerciali."
+DIP_REJECT_REASON_NO_EMBARGO				"Non hanno alcun embargo contro di noi."
+DIP_REJECT_REASON_RESEARCH				"Non interromperanno quella ricerca."
+DIP_REJECT_REASON_WEAPONS				"Non rinunceranno a quelle armi."
+DIP_REJECT_REASON_POLLUTION				"Inquiniamo molto più di loro."
+DIP_REJECT_REASON_POLLUTION_TERMS			"È più di quanto avessero accettato."
+DIP_REJECT_REASON_NO_PEACE				"Vogliono prima un trattato di pace con noi."
+DIP_REJECT_REASON_ENEMY_STRONG				"Non combatteranno un nemico così forte."
+DIP_REJECT_REASON_TOO_MANY_CITIES			"Hanno già più città di quante ne vogliano gestire."
 POPUP_DECLARE_WAR_ANNC					"Altezza, {player[1].civ_name_plural#ARTICLE} ci hanno dichiarato guerra!"
 
 ##

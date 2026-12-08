@@ -702,6 +702,32 @@ str_ldl_MakeThreat "Make Threat"
 POPUP_GENERIC_ACCEPT "{player[1].civ_name_singular} zgodzili sie na wszystkie Nasze warunki i propozycje."
 POPUP_GENERIC_REJECT "{player[1].civ_name_singular} odrzucili nasze propozycje."
 POPUP_GENERIC_THREAT_REJECT "The {player[1].civ_name_singular} odrzycili nasze grozby."
+
+##
+## Why the AI rejected a proposal (shown under the proposal in the response window)
+##
+DIP_REJECT_REASON_GENERIC "Nie widza w tym zadnej korzysci dla siebie."
+DIP_REJECT_REASON_REGARD "Nie maja o nas wystarczajaco dobrej opinii."
+DIP_REJECT_REASON_TRUST "Nie wierza, ze dotrzymamy slowa."
+DIP_REJECT_REASON_RECENT_WAR "Nie zapomnieli naszych niedawnych atakow na nich."
+DIP_REJECT_REASON_WANT_WAR "Chca z nami wojny, nie pokoju."
+DIP_REJECT_REASON_INCURSION "Nasze wojska znajduja sie na ich terytorium."
+DIP_REJECT_REASON_ALLIES "Nasze przymierza sa w konflikcie z ich wlasnymi."
+DIP_REJECT_REASON_CITY "Nie boja sie nas na tyle, by oddac miasto."
+DIP_REJECT_REASON_CANT_AFFORD "Nie moga sobie pozwolic na taka kwote."
+DIP_REJECT_REASON_NOTHING_WANTED "Nie mamy nic, czego by chcieli w zamian."
+DIP_REJECT_REASON_VALUE "Te warunki kosztowalyby ich za duzo."
+DIP_REJECT_REASON_WANT_MORE "Chca od nas wiecej w zamian."
+DIP_REJECT_REASON_RECENT_MAP "Niedawno widzieli nasza mape, a nasza oferta jest za mala."
+DIP_REJECT_REASON_NO_PIRACY "Nie napadaja na nasze szlaki handlowe."
+DIP_REJECT_REASON_NO_EMBARGO "Nie maja embarga wobec nas."
+DIP_REJECT_REASON_RESEARCH "Nie przerwa tych badan."
+DIP_REJECT_REASON_WEAPONS "Nie zrezygnuja z tej broni."
+DIP_REJECT_REASON_POLLUTION "Zanieczyszczamy znacznie bardziej niz oni."
+DIP_REJECT_REASON_POLLUTION_TERMS "To wiecej, niz na co sie zgodzili."
+DIP_REJECT_REASON_NO_PEACE "Chca najpierw traktatu pokojowego z nami."
+DIP_REJECT_REASON_ENEMY_STRONG "Nie beda walczyc z tak silnym wrogiem."
+DIP_REJECT_REASON_TOO_MANY_CITIES "Maja juz wiecej miast, niz chca zarzadzac."
 POPUP_DECLARE_WAR_ANNC "Wasza wysokosc, {player[1].civ_name_singular} wypowiedzieli Nam wojne!"
 
 ##
