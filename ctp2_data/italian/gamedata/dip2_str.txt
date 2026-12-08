@@ -92,7 +92,7 @@ REGARD_EVENT_ENEMY_NANO_INFECTED_CITY			"Il nostro uso sovversivo della nanotecn
 REGARD_EVENT_ENEMY_CREATED_PARK				"Il ricorso alla nanotecnologia ha suscitato odio e timore nei nostri confronti da parte {player[0].civ_name_plural#PREPOSITION}."
 REGARD_EVENT_ENEMY_INJOINED_CITY			"Il nostro ricorso alle ingiunzioni per ostacolare la produzione nelle città {player[0].country_name#ARTICLED_PREPOSITION} è fonte di attrito fra le nostre nazioni."
 REGARD_EVENT_ENEMY_PILLAGED				"Sono irritati per il fatto che le nostre truppe hanno razziato i loro miglioramenti di casella."
-REGARD_EVENT_UNITS_GIFTED				"Your generosity has not been forgotten. TRANSLATE PLEASE."
+REGARD_EVENT_UNITS_GIFTED				"La tua generosità non è stata dimenticata."
 REGARD_EVENT_WONDER					"{player[0].civ_name_plural#ARTICLE_CAP} sono impressionati per le incredibili meraviglie possedute dalla nostra nazione."
 
 ##
@@ -130,7 +130,7 @@ DIP_GREETING_FIRST_FOREIGN_4				"Vi porto i saluti di {player[0].leader_name}, c
 ##
 ## Proposal names
 ##
-DIP_NONE						"NONE"
+DIP_NONE						"NESSUNA"
 DIP_OFFER_GIVE_CITY					"Offri città..."
 DIP_REQUEST_GIVE_CITY					"Richiedi città..."
 DIP_OFFER_WITHDRAW_TROOPS				"Offri di ritirarti "
@@ -179,16 +179,16 @@ DIP_TREATY_ALLIANCE					"Alleanza"
 ##
 ## Proposal Details
 ##
-DIP_DETAILS_NONE_0					"NONE (Tone 0)"
-DIP_DETAILS_NONE_1					"NONE (Tone 1)"
-DIP_DETAILS_NONE_2					"NONE (Tone 2)"
-DIP_DETAILS_NONE_3					"NONE (Tone 3)"
-DIP_DETAILS_NONE_4					"NONE (Tone 4)"
-DIP_DETAILS_NONE_EX_0					"In cambio, NONE (Tone 0)"
-DIP_DETAILS_NONE_EX_1					"In cambio, NONE (Tone 1)"
-DIP_DETAILS_NONE_EX_2					"In cambio, NONE (Tone 2)"
-DIP_DETAILS_NONE_EX_3					"In cambio, NONE (Tone 3)"
-DIP_DETAILS_NONE_EX_4					"In cambio, NONE (Tone 4)"
+DIP_DETAILS_NONE_0					"NESSUNA (Tono 0)"
+DIP_DETAILS_NONE_1					"NESSUNA (Tono 1)"
+DIP_DETAILS_NONE_2					"NESSUNA (Tono 2)"
+DIP_DETAILS_NONE_3					"NESSUNA (Tono 3)"
+DIP_DETAILS_NONE_4					"NESSUNA (Tono 4)"
+DIP_DETAILS_NONE_EX_0					"In cambio, NESSUNA (Tono 0)"
+DIP_DETAILS_NONE_EX_1					"In cambio, NESSUNA (Tono 1)"
+DIP_DETAILS_NONE_EX_2					"In cambio, NESSUNA (Tono 2)"
+DIP_DETAILS_NONE_EX_3					"In cambio, NESSUNA (Tono 3)"
+DIP_DETAILS_NONE_EX_4					"In cambio, NESSUNA (Tono 4)"
 
 DIP_DETAILS_OFFER_GIVE_CITY_0				"Per una nazione stimata come la vostra, offriamo la città di {city[0].name}."
 DIP_DETAILS_OFFER_GIVE_CITY_1				"Come segno della nostra amicizia, vi offriamo il controllo della città di {city[0].name}."
@@ -656,7 +656,7 @@ DIP_DETAILS_TREATY_ALLIANCE_EX_2			"Inoltre, vi imploriamo di accettare un'allea
 DIP_DETAILS_TREATY_ALLIANCE_EX_3			"Inoltre, vi invitiamo ad allearci con la nostra grande nazione. Solo uno sciocco rifiuterebbe un'opportunità del genere."
 DIP_DETAILS_TREATY_ALLIANCE_EX_4			"Inoltre, vi sollecitiamo vivamente a stringere un'alleanza con noi."
 
-DIP_THREAT_NONE						"NONE"
+DIP_THREAT_NONE						"NESSUNA"
 DIP_DETAILS_THREAT_NONE					"Se vedi questo messaggio, prenditela con Joe Rumsey. È un bug."
 DIP_THREAT_MASS_TROOPS					"Concentra le truppe"
 DIP_DETAILS_THREAT_MASS_TROOPS				"Ci state facendo perdere la pazienza. Se non soddisferete le nostre richieste, concentreremo le nostre truppe sui vostri confini."

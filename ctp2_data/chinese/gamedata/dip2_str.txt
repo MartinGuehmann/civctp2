@@ -106,8 +106,8 @@ MOTIVATION_FEAR_TRADE_ADVICE "为保有国家竞争力，应当振兴我国经济。可透过贸易路线
 MOTIVATION_FEAR_TECHNOLOGY_ADVICE			"若不继续科技发展，我国的军队发展将很快日暮途穷"
 MOTIVATION_STOP_PIRACY_ADVICE "我贸易路线正遭受外国强掠，应即刻采取外交行动，扫除这项纷扰。"
 MOTIVATION_MAKE_FRIEND_ADVICE "应试着与强国建立伙伴关系，将有益于国家发展。"
-MOTIVATION_DESIRE_SCIENCE_ADVICE "我国科技进展落后于敌国，真令人感到忧心。可试着透过外交管道，引进科技项目。" MOTIVATION_DESIRE_GOLD_ADVICE "应增加黄金收入，以便能快速完成实时方案。"
-MOTIVATION_DESIRE_GOLD_ADVICE "We could use some more gold in our coffers, so that we can better achieve our immediate pursuits."
+MOTIVATION_DESIRE_SCIENCE_ADVICE "我国科技进展落后于敌国，真令人感到忧心。可试着透过外交管道，引进科技项目。"
+MOTIVATION_DESIRE_GOLD_ADVICE "应增加黄金收入，以便能快速完成实时方案。"
 MOTIVATION_FEAR_CITY_DEFENSE_ADVICE " 不幸地，{city[0].name}似乎快落入敌人手中，也许能藉由谈判来避免该城沦陷。"
 MOTIVATION_FEAR_POLLUTION_ADVICE "污染不仅会造成全球暖化，还会带来生态灾害，实在令人忧心。我们应致力于污染减量，并呼吁世界各国一同做环保。"
 

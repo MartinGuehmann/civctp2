@@ -92,7 +92,7 @@ REGARD_EVENT_ENEMY_NANO_INFECTED_CITY			"Les {player[0].civ_name_plural} ne nous
 REGARD_EVENT_ENEMY_CREATED_PARK				"Les {player[0].civ_name_plural} nous abhorrent d'avoir eu recours aux armes nano-technologiques."
 REGARD_EVENT_ENEMY_INJOINED_CITY			"Depuis que nous avons eu recours aux injonctions pour paralyser la productivité de leurs villes, les {player[0].civ_name_plural} sont en froid avec nous."
 REGARD_EVENT_ENEMY_PILLAGED				"Ils sont furieux que nos troupes aient pillé leurs aménagements de case."
-REGARD_EVENT_UNITS_GIFTED				"Your generosity has not been forgotten. TRANSLATE PLEASE."
+REGARD_EVENT_UNITS_GIFTED				"Votre générosité n'a pas été oubliée."
 REGARD_EVENT_WONDER					"Les {player[0].civ_name_plural} sont impressionnés par les merveilles que votre nation possède."
 
 ##
@@ -103,7 +103,7 @@ MOTIVATION_ENLIST_FRIENDS_ADVICE			"Nous devrions faire appel aux nations avec l
 MOTIVATION_FEAR_SCIENCE_ADVICE				"Notre manque d'innovation risque de mettre en péril notre puissance militaire. Nos armées seront bientôt évincées du champ de bataille si nous ne poursuivons pas nos efforts de recherche."
 MOTIVATION_FEAR_MILITARY_ADVICE				"Notre retard sur le plan militaire met en péril notre position dans le monde. Nous devrions sceller des alliances pour renforcer notre position."
 MOTIVATION_FEAR_TRADE_ADVICE				"Si nous voulons rester compétitifs, nous devons redynamiser notre économie, notamment en étendant nos routes commerciales à d'autres pays et en concluant des pactes commerciaux."
-MOTIVATION_FEAR_TECHNOLOGY_ADVICE			"If we do not continue our research, our troops will be soon at the end of their tether."
+MOTIVATION_FEAR_TECHNOLOGY_ADVICE			"Si nous n'avançons pas dans nos recherches, nos troupes seront bientôt à bout de forces."
 MOTIVATION_STOP_PIRACY_ADVICE				"Nos routes commerciales sont attaquées par des pirates étrangers. Nous devrions prendre des mesures diplomatiques pour venir à bout de ces difficultés."
 MOTIVATION_MAKE_FRIEND_ADVICE				"Nous devrions collaborer avec des nations solides de façon à atteindre nos objectifs plus facilement."
 MOTIVATION_DESIRE_SCIENCE_ADVICE			"Je crains que nous ne soyons devancés par nos rivaux en matière de progrès technologique. Nous devrions chercher à accroître nos connaissances en menant des actions diplomatiques."
