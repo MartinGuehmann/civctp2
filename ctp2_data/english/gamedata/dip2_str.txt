@@ -727,6 +727,7 @@ DIP_REJECT_REASON_POLLUTION				"We pollute far more than they do."
 DIP_REJECT_REASON_POLLUTION_TERMS			"That is more than they agreed to."
 DIP_REJECT_REASON_NO_PEACE				"They want a peace treaty with us first."
 DIP_REJECT_REASON_ENEMY_STRONG				"They will not fight an enemy that strong."
+DIP_REJECT_REASON_TOO_MANY_CITIES			"They already have more cities than they want to manage."
 POPUP_DECLARE_WAR_ANNC					"Your highness, the {player[1].civ_name_plural} have declared war on us!"
 
 ##

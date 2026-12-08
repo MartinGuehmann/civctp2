@@ -958,7 +958,10 @@ STDEHANDLER(AcceptGifts_ProposalResponseEvent)
 	       sender_proposal.detail.first_type == PROPOSAL_OFFER_GIVE_CITY
 	    && excesscitygift_PlayerOverCityLimit(receiver)
 	  )
+	{
+		receiver_diplomat.NoteRejectReason(sender, "DIP_REJECT_REASON_TOO_MANY_CITIES");
 		return GEV_HD_Continue;
+	}
 
 	receiver_diplomat.ConsiderResponse(sender, RESPONSE_ACCEPT, accept_priority);
 
