@@ -3297,6 +3297,7 @@ str_profile_DragScroll                          "’†ƒ{ƒ^ƒ“ƒhƒ‰ƒbƒO‚Åƒ}ƒbƒv‚ğƒXƒNƒ
 str_profile_WheelZoom                           "ƒ}ƒEƒXƒzƒC[ƒ‹‚Åƒ}ƒbƒv‚ğƒY[ƒ€"
 str_profile_RightClickMove                      "‰EƒNƒŠƒbƒN‚Å‘I‘ğ’†‚ÌŒR’c‚ğˆÚ“®"
 str_profile_ContinentsMap                      "‘å—¤ƒ}ƒbƒv"                                   # New maps: continents parted by deep ocean, mountain ranges, rain shadows, goods of their own
+str_profile_ShowTileYields                     "ƒ}ƒbƒvã‚Éƒ}ƒX‚ÌûŠn—Ê‚ğ•\¦"
 str_profile_MapFullResolution                   "‰æ–Ê‚Ìƒtƒ‹‰ğ‘œ“x‚Åƒ}ƒbƒv‚ğ•`‰æ"  # Under an interface enlarged by a smaller game resolution
 str_profile_AutoSwitchTabs                      "ƒRƒ“ƒgƒ[ƒ‹ƒpƒlƒ‹ ƒ^ƒu‚Ì©“®Ø‘Ö"
 str_profile_AutoRenameCities                    "Œšİ‚É“ss–¼‚Ì•ÏX‚ğ‹–‚·"
