@@ -833,6 +833,9 @@
     <ClCompile Include="..\gs\world\UnseenCell.cpp">
       <Filter>gs\world</Filter>
     </ClCompile>
+    <ClCompile Include="..\gs\world\ContinentsGen.cpp">
+      <Filter>gs\world</Filter>
+    </ClCompile>
     <ClCompile Include="..\gs\world\WldGen.cpp">
       <Filter>gs\world</Filter>
     </ClCompile>
@@ -3110,6 +3113,9 @@
       <Filter>gs\world</Filter>
     </ClInclude>
     <ClInclude Include="..\gs\world\UnseenCell.h">
+      <Filter>gs\world</Filter>
+    </ClInclude>
+    <ClInclude Include="..\gs\world\ContinentsGen.h">
       <Filter>gs\world</Filter>
     </ClInclude>
     <ClInclude Include="..\gs\world\UnseenCellQuadTree.h">
