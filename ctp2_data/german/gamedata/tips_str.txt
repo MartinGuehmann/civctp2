@@ -1013,3 +1013,5 @@ STATUSBAR_RANKSCRN_SELECT_MEASURE_DISPLAY		"Ermöglicht die Auswahl einer Maßeinh
 TOOLTIP_RANKSCRN_SELECT_MEASURE_DISPLAY			"Maßeinheit wählen"
 STATUSBAR_RANKSCRN_CLOSE_BUTTON				"Schließt die Rangliste und kehrt zum Spiel zurück."
 TOOLTIP_RANKSCRN_CLOSE_BUTTON				"Schließen"
+# ctp2-redux: diplomatic advisor (diplomacy window)
+STATUSBAR_DIPMAN_ADVICE_DISPLAY	"Rat des diplomatischen Beraters, allgemein oder zur gewählten Nation."

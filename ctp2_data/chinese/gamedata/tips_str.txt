@@ -1013,3 +1013,5 @@ STATUSBAR_RANKSCRN_SELECT_MEASURE_DISPLAY		"选择排名标准，观看各文明的排行先后。
 TOOLTIP_RANKSCRN_SELECT_MEASURE_DISPLAY		"排名标准"
 STATUSBAR_RANKSCRN_CLOSE_BUTTON			"按此钮以结束排行榜。"
 TOOLTIP_RANKSCRN_CLOSE_BUTTON				"关闭"
+# ctp2-redux: diplomatic advisor (diplomacy window)
+STATUSBAR_DIPMAN_ADVICE_DISPLAY	"Advice of the diplomatic advisor, in general or about the selected nation."
