@@ -2510,7 +2510,7 @@ void Scheduler::Add_New_Matches_For_Goal
 		  )
 			continue;
 
-		goal_ptr->Add_Match(agent, update_match_value);
+		goal_ptr->Add_Match(agent, update_match_value, false, "Add_New_Matches_For_Goal");
 	}
 }
 
@@ -2562,7 +2562,7 @@ void Scheduler::Add_New_Matches_For_Agent
 			if(goal_iter->second->IsInvalid())
 				continue;
 
-			goal_iter->second->Add_Match(agent);
+			goal_iter->second->Add_Match(agent, true, false, "Add_New_Matches_For_Agent");
 		}
 	}
 }

@@ -1164,7 +1164,7 @@ void Goal::Set_Matching_Value(Utility combinedUtility)
 	m_combinedUtility = combinedUtility;
 }
 
-bool Goal::Add_Match(const Agent_ptr & agent, const bool update_match_value, const bool needsCargo)
+bool Goal::Add_Match(const Agent_ptr & agent, const bool update_match_value, const bool needsCargo, const char * caller)
 {
 	// Was debug/logging-only diagnosis (DUPEMATCHDIAG) that let the
 	// duplicate through regardless - every one of 200+ hits across several
@@ -1194,10 +1194,12 @@ bool Goal::Add_Match(const Agent_ptr & agent, const bool update_match_value, con
 		{
 #if defined(_DEBUG) || defined(USE_LOGGING)
 			DPRINTF(k_DBG_SCHEDULER,
-			    ("DUPEMATCHDIAG goal %x (%s) target %s: Add_Match called for agent %x army 0x%lx player %d, already present in m_matches (size %zu), agent dead %d, agent has goal %d\n",
+			    ("DUPEMATCHDIAG goal %x (%s) target %s: Add_Match called by %s for agent %x army 0x%lx player %d, already present in m_matches (size %zu, first added by %s), agent dead %d, agent has goal %d\n",
 			     this, g_theGoalDB->Get(m_goal_type)->GetNameText(), GetTargetName(),
+			     caller,
 			     agent, agent->Get_Army().m_id, m_playerId,
 			     m_matches.size(),
+			     plan_test_iter->Get_Added_By() ? plan_test_iter->Get_Added_By() : "unknown",
 			     agent->Get_Is_Dead(),
 			     agent->Has_Any_Goal()));
 			Assert(plan_test_iter->Get_Agent() != agent);
@@ -1208,7 +1210,7 @@ bool Goal::Add_Match(const Agent_ptr & agent, const bool update_match_value, con
 
 	if(!agent->Get_Is_Dead())
 	{
-		Plan the_match(agent, needsCargo);
+		Plan the_match(agent, needsCargo, caller);
 
 		Utility matchingValue = Goal::BAD_UTILITY;
 

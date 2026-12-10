@@ -158,7 +158,7 @@ Agent::Agent(const Army & army)
 			// got back in, falling to GOAL_EXPLORE instead - repeating
 			// every time a fresh settler is delivered. See
 			// transfergoalfrom_stale_agent_pointer memory.
-			transferGoal->Add_Match(this);
+			transferGoal->Add_Match(this, true, false, "Agent::Agent transfer-hint");
 			transferGoal->Commit_Agent(this);
 		}
 	}
