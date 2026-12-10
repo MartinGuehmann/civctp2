@@ -915,12 +915,32 @@ void Diplomat::BeginTurn()
 		m_lastMotivation[foreigner] = m_motivations.end();
 	}
 
-	for ( ForeignerVector::iterator iter = m_foreigners.begin();
-		  iter != m_foreigners.end();
-		  ++iter ) {
+	for ( size_t foreignerId = 0; foreignerId < m_foreigners.size(); ++foreignerId ) {
 
-		iter->SetMyLastResponse( Diplomat::s_badResponse );
-		iter->SetMyLastNewProposal( Diplomat::s_badNewProposal );
+		m_foreigners[foreignerId].SetMyLastResponse( Diplomat::s_badResponse );
+
+		// Was unconditional - wiped the record of a proposal we're still
+		// waiting on a response for, if this player's own next BeginTurn()
+		// fires while the propose->respond chain (4+ hops through
+		// g_gevManager) is still outstanding toward this specific
+		// foreigner. DipWizard::SetViewResponse then re-fetches by
+		// (senderId, receiverId) key to display the response and finds
+		// nothing, hitting Assert(isBadProposal) - rare in general (needs
+		// the chain still pending exactly when BeginTurn() re-fires for
+		// this sender), but far more frequent than the "1 in 812 turns"
+		// baseline once this player's own seat is AI-attached (every
+		// exchange it starts is then a pure robot-vs-robot one, the only
+		// kind that takes this async path at all). GetReceiverHasInitiative
+		// is exactly "I sent them something, still waiting on their
+		// response" - true from ExecuteEventNewProposal (when the proposal
+		// actually goes out) until ChooseNewProposal/ContinueDiplomacy
+		// clears it on conclusion, so skipping the reset while it's true
+		// leaves the live proposal in place until it's properly resolved.
+		// See dipwizard_setviewresponse_badproposal memory.
+		if ( !GetReceiverHasInitiative(static_cast<PLAYER_INDEX>(foreignerId)) )
+		{
+			m_foreigners[foreignerId].SetMyLastNewProposal( Diplomat::s_badNewProposal );
+		}
 	}
 
 	g_gevManager->AddEvent(GEV_INSERT_Tail,
