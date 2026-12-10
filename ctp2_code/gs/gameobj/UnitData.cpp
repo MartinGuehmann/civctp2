@@ -4543,7 +4543,11 @@ ORDER_RESULT UnitData::AssassinateRuler(Unit c)
 	}
 
 	DPRINTF(k_DBG_GAMESTATE, ("assasination succeeded\n"));
-	g_player[c.GetOwner()]->SetGovernmentType(0);
+	// Not SetGovernmentType(0): that would also schedule Anarchy itself as
+	// the government to recover to afterwards, permanently stranding the
+	// victim (confirmed via playtest - a victim assassinated repeatedly
+	// stayed in Anarchy for the rest of the game).
+	g_player[c.GetOwner()]->ForceTemporaryAnarchy();
 	g_player[c.GetOwner()]->AssasinateRuler();
 
 	return SpecialCityAttackResult(ORDER_RESULT_SUCCEEDED, SPECATTACK_BOMBCABINET, c);

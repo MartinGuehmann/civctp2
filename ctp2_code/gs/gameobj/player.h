@@ -746,6 +746,13 @@ public:
 	PLAYER_INDEX GetOwner() const { return m_owner; }
 	sint32 GetGovernmentType() const { return m_government_type; }
 	bool   SetGovernmentType(sint32 type);
+	// Forces an unplanned Anarchy period (e.g. a successful ruler
+	// assassination) without picking a new government, unlike
+	// SetGovernmentType(0) - which would also schedule Anarchy itself
+	// as the government to settle into afterwards, stranding the
+	// player in Anarchy for good. Restores their own prior government
+	// once the Anarchy period ends; a no-op if already in Anarchy.
+	void   ForceTemporaryAnarchy();
 	bool   ActuallySetGovernment(sint32 type);
 	void   AttemptRevolt(void) ;
 	void   Revolt(const sint32 idx) ;

@@ -6601,6 +6601,22 @@ bool Player::SetGovernmentType(sint32 type)
 	}
 }
 
+void Player::ForceTemporaryAnarchy()
+{
+	if (m_government_type == 0)
+	{
+		// Already in Anarchy (possibly mid-transition toward a real
+		// government already scheduled in m_set_government_type) - leave
+		// the existing recovery alone rather than overwriting its target.
+		return;
+	}
+
+	m_set_government_type = m_government_type;
+	sint32 const turns = g_rand->Next(g_theConstDB->Get(0)->GetMaxGovernmentChangeTurns()) + 1;
+	m_change_government_turn = GetCurRound() + turns;
+	ActuallySetGovernment(0);
+}
+
 bool Player::ActuallySetGovernment(sint32 type)
 {
 	if(m_government_type == type) {
