@@ -2264,6 +2264,7 @@ ORDER_RESULT ArmyData::AssassinateRuler(const MapPoint &point)
 	SlicObject *so = new SlicObject("911ConductHitFailedAttack");
 	so->AddRecipient(m_owner);
 	so->AddCity(c);
+	so->AddPlayer(m_owner); // CONDUCTHIT_FAILED_ATTACK's text uses {player[0].sir}
 	g_slicEngine->Execute(so);
 
 	return ORDER_RESULT_ILLEGAL;
