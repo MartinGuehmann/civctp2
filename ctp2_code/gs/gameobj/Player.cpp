@@ -5725,13 +5725,21 @@ void Player::BuildEndGame(sint32 type, Unit city)
 	Assert(b);
 }
 
-void Player::AddWonder(sint32 wonder, Unit &city)
+void Player::AddWonder(sint32 wonder, Unit &city, bool newConstruction)
 {
 	DPRINTF(k_DBG_GAMESTATE, ("Player %d built wonder %d\n", m_owner, wonder));
 	m_builtWonders |= ((uint64)1 << wonder);
 
 	const WonderRecord *wrec = wonderutil_Get(wonder, m_owner);
 
+	// The one-time completion effects below must fire only when the wonder is
+	// actually finished, not when a city holding an already-counted wonder
+	// changes owner (capture, trade, etc. - see UnitData::SetOwner) - otherwise
+	// e.g. the Eden Project's PollutersToParks destroys 3 more cities, or
+	// FreeSlaves/IncreaseHP/TemporaryFullHappiness/NukesEliminated re-apply,
+	// on every single capture of that city.
+	if (newConstruction)
+	{
 	sint32 polluters;
 	if (wrec->GetPollutersToParks(polluters))
 	{
@@ -5822,11 +5830,6 @@ void Player::AddWonder(sint32 wonder, Unit &city)
 		}
 	}
 
-	sint32 readinessReduction = wonderutil_GetReadinessCostReduction((uint64)1 << wonder);
-	if(readinessReduction > 0) {
-		m_readiness->RecalcCost();
-	}
-
 	if(wonderutil_GetNukesEliminated((uint64) 1 << wonder)) {
 		sint32 i, p;
 		SlicObject *so = new SlicObject("251NaniteDefuseEliminatesNukes");
@@ -5876,6 +5879,12 @@ void Player::AddWonder(sint32 wonder, Unit &city)
 		for(i = 0; i < m_all_cities->Num(); i++) {
 			m_all_cities->Access(i).GetData()->GetCityData()->Unconvert(FALSE);
 		}
+	}
+	} // newConstruction
+
+	sint32 readinessReduction = wonderutil_GetReadinessCostReduction((uint64)1 << wonder);
+	if(readinessReduction > 0) {
+		m_readiness->RecalcCost();
 	}
 
 	if(wonderutil_Get(wonder, m_owner)->GetGlobalRadar()) {

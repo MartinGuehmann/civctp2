@@ -849,7 +849,12 @@ public:
 	bool   GetCapitolPos(MapPoint &pos) const;
 
 	void   BuildWonder(Unit city, sint32 wonder);
-	void   AddWonder(sint32 wonder, Unit &city);
+	// newConstruction: false when a city changes owner and already has this
+	// wonder built - only AddWonder's persistent per-owner state (m_builtWonders,
+	// m_wonderBuildings, global radar flag, build-queue legality) should transfer,
+	// not its one-time completion effects (PollutersToParks, FreeSlaves, etc.),
+	// which must fire only once, when the wonder is actually completed.
+	void   AddWonder(sint32 wonder, Unit &city, bool newConstruction = true);
 	void   RemoveWonder(sint32 wonder, bool destroyed);
 	void   GiveActualBuildingEverywhereWonders(Unit &city);
 	bool   HasWonder(sint32 wonder) const;
