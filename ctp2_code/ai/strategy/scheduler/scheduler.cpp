@@ -1929,7 +1929,24 @@ Scheduler::Sorted_Goal_Iter Scheduler::Remove_Goal(const Scheduler::Sorted_Goal_
 	{
 		if (*(*goal_iter) == (*sorted_goal_iter->second))
 		{
-			m_goals.erase(goal_iter);
+			// m_goal_iter is a Scheduler member now, parked mid-chain across
+			// separate GEV_ProcessGoal event dispatches for this same
+			// player (see scheduler_process_cycles_replacement_idea
+			// memory) - if some other queued event prunes/removes exactly
+			// the goal m_goal_iter is sitting on before that chain resumes,
+			// a plain erase() here left it dangling at a freed list node,
+			// and the next Process_Goal_Match() dereferenced the already-
+			// deleted Goal below. Confirmed via a playtest core dump:
+			// SIGBUS in Goal::Remove_Dead_Agents with m_matches/m_agents
+			// full of unrelated reused-heap garbage.
+			if (goal_iter == m_goal_iter)
+			{
+				m_goal_iter = m_goals.erase(goal_iter);
+			}
+			else
+			{
+				m_goals.erase(goal_iter);
+			}
 			break;
 		}
 	}
