@@ -74,6 +74,7 @@ REGARD_EVENT_HOLD_RECEPTION				"Gli emissari {player[0].civ_name_plural#PREPOSIT
 REGARD_EVENT_VIOLATE_TRADE_PACT				"Il nostro embargo sulle loro rotte commerciali ha rappresentato una violazione degli accordi, per la quale non ci hanno ancora perdonato."
 REGARD_EVENT_VIOLATED_MILITARY_PACT			"Il nostro rifiuto a tener fede al patto militare ha causato un raffreddamento dei rapporti diplomatici. Si sentono traditi."
 REGARD_EVENT_VIOLATED_POLLUTION_PACT			"Il nostro rifiuto a tenere fede al patto anti-inquinamento ha fatto infuriare questa nazione."
+REGARD_EVENT_VIOLATED_RESEARCH_PACT			"Il nostro rifiuto a tenere fede al patto di ricerca ha fatto infuriare questa nazione."
 REGARD_EVENT_STEAL_TECHNOLOGY				"{player[0].civ_name_plural#ARTICLE_CAP} sono irritati per il furto della loro tecnologia."
 REGARD_EVENT_ENEMY_INCITED_REVOLUTION			"Il nostro recente supporto alle fazioni ribelli nelle città {player[0].country_name#ARTICLED_PREPOSITION} non è passato inosservato."
 REGARD_EVENT_ENEMY_ASSASSINATED_RULER			"Protestano contro il nostro coinvolgimento nell'assassinio di alcuni personaggi pubblici {player[0].country_name#ARTICLED_PREPOSITION}."

@@ -74,6 +74,7 @@ REGARD_EVENT_HOLD_RECEPTION				"Vyslanci národa {player[0].civ_name_plural} jsou
 REGARD_EVENT_VIOLATE_TRADE_PACT				"Naše embargo na jejich obchod bylo porušením paktu. Ještì nám to neodpustili."
 REGARD_EVENT_VIOLATED_MILITARY_PACT			"Naše odmítnutí dodržet vojenský pakt ochladilo vztahy mezi námi. Cítí se zrazeni."
 REGARD_EVENT_VIOLATED_POLLUTION_PACT			"Naše odmítnutí dodržet pakt o zneèištìní tento národ rozhnìvalo."
+REGARD_EVENT_VIOLATED_RESEARCH_PACT			"Naše odmítnutí dodržet vìdecký pakt tento národ rozhnìvalo."
 REGARD_EVENT_STEAL_TECHNOLOGY				"{player[0].country_name} je rozhnìván naší krádeží jejich technologie."
 REGARD_EVENT_ENEMY_INCITED_REVOLUTION			"Naše nedávná podpora povstalcù ve mìstech národa {player[0].civ_name_singular} nezùstala bez povšimnutí."
 REGARD_EVENT_ENEMY_ASSASSINATED_RULER			"Protestují proti naší úèasti na atentátu na veøejné osobnosti národa {player[0].civ_name_singular}."

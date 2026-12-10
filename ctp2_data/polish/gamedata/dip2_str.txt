@@ -74,6 +74,7 @@ REGARD_EVENT_HOLD_RECEPTION "Wladze {player[0].civ_name_plural} sa ciagle pod po
 REGARD_EVENT_VIOLATE_TRADE_PACT "Embargo nalozone na ta nacje bylo naruszeniem naszych umow.  Ale zostalo to nam juz wybaczone."
 REGARD_EVENT_VIOLATED_MILITARY_PACT "Odmowa przestrzegania paktu wojskowego pogorszyla stosunki miedzy naszymi nacjami."
 REGARD_EVENT_VIOLATED_POLLUTION_PACT "Odmowa przestrzegania paktu wojskowego ekologicznego rozwscieczyla ta nacje."
+REGARD_EVENT_VIOLATED_RESEARCH_PACT "Odmowa przestrzegania paktu naukowego rozwscieczyla ta nacje."
 REGARD_EVENT_STEAL_TECHNOLOGY "{player[0].country_name} jest na nas wsciekla z powodu kradziezy ich technologi."
 REGARD_EVENT_ENEMY_INCITED_REVOLUTION "Podburzanie do rebeli w miastach {player[0].civ_name_plural} nie podniesie ich zaufania do nas."
 REGARD_EVENT_ENEMY_ASSASSINATED_RULER "{player[0].civ_name_singular} sa oburzeni dokonaniem przez nas zamachu na osoby publiczne."

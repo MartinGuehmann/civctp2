@@ -74,6 +74,7 @@ REGARD_EVENT_HOLD_RECEPTION "{player[0].civ_name_plural}特使仍感动于我外交官对他
 REGARD_EVENT_VIOLATE_TRADE_PACT "我国对其采取的贸易禁运巳违反两国间的贸易协议，他们无法原谅这件事。"
 REGARD_EVENT_VIOLATED_MILITARY_PACT "我国拒绝遵守军事同盟协议，造成了双方关系冻结，他们觉得遭到背叛。"
 REGARD_EVENT_VIOLATED_POLLUTION_PACT "我国拒绝遵守污染防制协议，激怒了该国。"
+REGARD_EVENT_VIOLATED_RESEARCH_PACT "我国拒绝遵守科研合作协议，激怒了该国。"
 REGARD_EVENT_STEAL_TECHNOLOGY "{player[0].country_name}相当气愤于我国窃取该国科技。"
 REGARD_EVENT_ENEMY_INCITED_REVOLUTION "我国对{player[0].civ_name_singular}叛军的支助仍未被发现。"
 REGARD_EVENT_ENEMY_ASSASSINATED_RULER "他们对于我国涉入{player[0].civ_name_singular}公众人物遭刺事件，提出严正的抗议。"

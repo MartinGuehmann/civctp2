@@ -74,6 +74,7 @@ REGARD_EVENT_HOLD_RECEPTION				"The {player[0].civ_name_plural} emissaries are s
 REGARD_EVENT_VIOLATE_TRADE_PACT				"Our embargo of their trade was a violation our pact.  They have yet to forgive us."
 REGARD_EVENT_VIOLATED_MILITARY_PACT			"Our refusal to live up to our military pact has chilled relations between us.  They feel betrayed."
 REGARD_EVENT_VIOLATED_POLLUTION_PACT			"Our refusal to live up to our pollution pact has angered this nation."
+REGARD_EVENT_VIOLATED_RESEARCH_PACT			"Our refusal to live up to our research pact has angered this nation."
 REGARD_EVENT_STEAL_TECHNOLOGY				"{player[0].country_name} is angered at our theft of their technology."
 REGARD_EVENT_ENEMY_INCITED_REVOLUTION			"Our recent support of rebel factions within {player[0].civ_name_singular} cities has not gone unnoticed."
 REGARD_EVENT_ENEMY_ASSASSINATED_RULER			"They protest our involvement in the assassination of {player[0].civ_name_singular} public figures."

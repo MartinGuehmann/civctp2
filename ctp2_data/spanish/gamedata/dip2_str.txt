@@ -74,6 +74,7 @@ REGARD_EVENT_HOLD_RECEPTION				"La delegación de los {player[0].civ_name_plural}
 REGARD_EVENT_VIOLATE_TRADE_PACT				"Nuestro embargo comercial ha sido una violación de nuestro pacto. Aún no nos lo han perdonado."
 REGARD_EVENT_VIOLATED_MILITARY_PACT			"Nuestro rechazo a atenernos a los términos del acuerdo militar ha enfriado nuestras relaciones. Se sienten traicionados."
 REGARD_EVENT_VIOLATED_POLLUTION_PACT			"Nuestro rechazo a atenernos a los términos del pacto de contaminación ha irritado a esta nación."
+REGARD_EVENT_VIOLATED_RESEARCH_PACT			"Nuestro rechazo a atenernos a los términos del pacto de investigación ha irritado a esta nación."
 REGARD_EVENT_STEAL_TECHNOLOGY				"{player[0].country_name} actúa con hostilidad porque hemos robado su tecnología."
 REGARD_EVENT_ENEMY_INCITED_REVOLUTION			"El apoyo que hemos prestado recientemente a las facciones rebeldes en ciudades de {player[0].civ_name_singular} no ha pasado desapercibido."
 REGARD_EVENT_ENEMY_ASSASSINATED_RULER			"Protestan por nuestra implicación en el asesinato de personajes públicos de {player[0].civ_name_singular}."

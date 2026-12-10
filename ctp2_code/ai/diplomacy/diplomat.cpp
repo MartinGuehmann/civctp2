@@ -1005,7 +1005,7 @@ void Diplomat::LogRegardEvent(const PLAYER_INDEX & foreignerId,
 
 void Diplomat::LogViolationEvent(const PLAYER_INDEX foreignerId, const PROPOSAL_TYPE proposal_type)
 {
-	StringId strId;
+	StringId strId = STRING_INDEX_INVALID;
 	REGARD_EVENT_TYPE regard_event_type = REGARD_EVENT_DIPLOMACY;
 	bool act_of_war = false;
 	const char * trust_message = NULL;
@@ -1120,7 +1120,7 @@ void Diplomat::LogViolationEvent(const PLAYER_INDEX foreignerId, const PROPOSAL_
 		break;
 
 	case PROPOSAL_TREATY_RESEARCH_PACT:
-		g_theStringDB->GetStringID("REGARD_EVENT_VIOLATED_RESEACH_PACT", strId);
+		g_theStringDB->GetStringID("REGARD_EVENT_VIOLATED_RESEARCH_PACT", strId);
 		regard_event_type = REGARD_EVENT_DIPLOMACY;
 
 		trust_message = "TrustLossViolatedResearchPact";

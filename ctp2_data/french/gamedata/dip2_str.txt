@@ -74,6 +74,7 @@ REGARD_EVENT_HOLD_RECEPTION				"Les émissaires des {player[0].civ_name_plural} s
 REGARD_EVENT_VIOLATE_TRADE_PACT				"Notre embargo commercial constitue une violation de pacte qu'ils ne sont pas prêts à nous pardonner."
 REGARD_EVENT_VIOLATED_MILITARY_PACT			"Notre refus de respecter le pacte militaire que nous avons signé avec eux a jeté un froid dans nos relations. Leur nation se sent trahie."
 REGARD_EVENT_VIOLATED_POLLUTION_PACT			"Notre refus de respecter le pacte anti-pollution que nous avons signé avec eux a suscité leur courroux."
+REGARD_EVENT_VIOLATED_RESEARCH_PACT			"Notre refus de respecter le pacte de recherche que nous avons signé avec eux a suscité leur courroux."
 REGARD_EVENT_STEAL_TECHNOLOGY				"Les {player[0].civ_name_plural} nous en veulent de leur avoir volé leur technologie."
 REGARD_EVENT_ENEMY_INCITED_REVOLUTION			"Le soutien récent que nous avons apporté aux factions rebelles dans les villes des {player[0].civ_name_plural} n'est pas passé inaperçu."
 REGARD_EVENT_ENEMY_ASSASSINATED_RULER			"Ils protestent contre notre implication dans l'assassinat d'éminents {player[0].civ_name_plural}."

@@ -74,6 +74,7 @@ REGARD_EVENT_HOLD_RECEPTION				"Die Gesandten {player[0].civ_name_plural#ARTICLE
 REGARD_EVENT_VIOLATE_TRADE_PACT				"Unser Handelsembargo gegen sie war ein Verstoß gegen unser Abkommen und das haben sie uns noch nicht verziehen."
 REGARD_EVENT_VIOLATED_MILITARY_PACT			"Unsere Weigerung, uns an das mit dieser Nation geschlossene Militärabkommen zu halten, hat zu diplomatischen Unstimmigkeiten geführt. Sie fühlen sich hintergangen."
 REGARD_EVENT_VIOLATED_POLLUTION_PACT			"Sie sind sehr verärgert, weil wir uns weigern, das mit dieser Nation geschlossene Umweltschutzabkommen einzuhalten."
+REGARD_EVENT_VIOLATED_RESEARCH_PACT			"Sie sind sehr verärgert, weil wir uns weigern, das mit dieser Nation geschlossene Forschungsabkommen einzuhalten."
 REGARD_EVENT_STEAL_TECHNOLOGY				"Die {player[0].civ_name_plural } sind sehr erbost darüber, dass wir ihre Technologie gestohlen haben."
 REGARD_EVENT_ENEMY_INCITED_REVOLUTION			"Es ist nicht unbemerkt geblieben, dass wir den Rebellen in den {player[0].civ_name_singular#UNDEF_SINGULAR_DAT} Städten in jüngster Vergangenheit unsere Unterstützung gewährt haben."
 REGARD_EVENT_ENEMY_ASSASSINATED_RULER			"Sie protestieren gegen unsere Beteiligung an den Anschlägen auf prominente Persönlichkeiten in {player[0].country_name}."

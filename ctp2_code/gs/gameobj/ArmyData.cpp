@@ -7141,10 +7141,11 @@ void ArmyData::InformAI(const UNIT_ORDER_TYPE order_type, const MapPoint &pos)
 	switch (order_type)
 	{
 		case UNIT_ORDER_STEAL_TECHNOLOGY:
+		{
 			city_diplomat.GetCurrentDiplomacy(m_owner).GetCreateParkRegardCost(cost);
 			// CreateParkRegardCost since there's no 'StealTechologyRegardCost'
 
-			StringId strId;
+			StringId strId = STRING_INDEX_INVALID;
 			g_theStringDB->GetStringID("REGARD_EVENT_STEAL_TECHNOLOGY", strId);
 			city_diplomat.LogRegardEvent( m_owner,
 				cost,
@@ -7153,6 +7154,7 @@ void ArmyData::InformAI(const UNIT_ORDER_TYPE order_type, const MapPoint &pos)
 
 			city_diplomat.LogViolationEvent(m_owner, PROPOSAL_TREATY_RESEARCH_PACT);
 			break;
+		}
 
 		default:
 			break;
