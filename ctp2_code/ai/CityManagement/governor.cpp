@@ -5725,7 +5725,7 @@ sint32 Governor::ComputeBestMilitaryReadiness() const
 
 	// At peace with everybody: alert instead of war readiness, units cost
 	// less support (ReadyAlertCoef) for slightly fewer hit points.
-	if (new_level > READINESS_LEVEL_ALERT && Diplomat::GetDiplomat(m_playerId).AtWarCount() == 0)
+	if (new_level > READINESS_LEVEL_ALERT && Diplomat::GetDiplomat(m_playerId).AtWarCount() == 0 && m_playerId > 0)
 	{
 		new_level = READINESS_LEVEL_ALERT;
 	}
