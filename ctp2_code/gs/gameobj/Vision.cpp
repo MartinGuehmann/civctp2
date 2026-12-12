@@ -326,6 +326,20 @@ void Vision::MergeMap(Vision *src)
 						m_unseenCells->Insert(newUnseen);
 					}
 				}
+				else
+				{
+					// He currently sees this tile himself (not just a
+					// stale snapshot) - take a fresh one the same way
+					// the already-explored branch above does. Without
+					// this, a tile newly explored through a map
+					// exchange/gossip reveal got marked explored with
+					// no m_unseenCells entry at all, so once it left
+					// our own vision again GetLastSeen() found nothing
+					// and it rendered as never-explored instead of
+					// fogged with a last-known snapshot.
+					ucell.m_unseenCell = new UnseenCell(point);
+					m_unseenCells->Insert(ucell);
+				}
 			}
 		}
 	}
@@ -404,6 +418,13 @@ bool Vision::MergePoint(sint32 x, sint32 y)
 			{
 				delete ucell.m_unseenCell;
 			}
+			// Replace it with a fresh snapshot - he currently sees
+			// this tile himself, so it's not just going back to the
+			// stale unseen cell we just removed. Without this, the
+			// tile ends up explored with no m_unseenCells entry at
+			// all once it leaves our own vision again.
+			ucell.m_unseenCell = new UnseenCell(point);
+			m_unseenCells->Insert(ucell);
 			return true;
 		}
 	}
@@ -411,10 +432,11 @@ bool Vision::MergePoint(sint32 x, sint32 y)
 	{
 		*myVersion |= k_EXPLORED_BIT;
 
+		MapPoint point(x, y);
+		Unconvert(point);
+
 		if((*hisVersion & k_VISIBLE_REFERENCE_MASK) == 0)
 		{
-			MapPoint point(x, y);
-			Unconvert(point);
 			UnseenCellCarton ucell;
 			if(m_mergeFrom->m_unseenCells->GetAt(point, ucell))
 			{
@@ -423,6 +445,15 @@ bool Vision::MergePoint(sint32 x, sint32 y)
 
 				m_unseenCells->Insert(newUnseen);
 			}
+		}
+		else
+		{
+			// He currently sees this newly-explored tile himself -
+			// same fresh-snapshot case as above, just for a tile we
+			// had never explored at all before this merge.
+			UnseenCellCarton ucell;
+			ucell.m_unseenCell = new UnseenCell(point);
+			m_unseenCells->Insert(ucell);
 		}
 		return true;
 	}
