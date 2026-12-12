@@ -842,6 +842,15 @@ sint32 Cell::GetNumFortifiedUnits() const
 	{
 		for(sint32 i = 0; i < m_unit_army->Num(); ++i)
 		{
+			// Same stale-id gap as World::GetEmptyTransports/
+			// Happy::CalcMartialLaw - m_unit_army can carry an id for a
+			// unit already removed from the pool; operator-> returns
+			// NULL for it (see github_issue_480_unitdead_trigger_revalidate).
+			if(!m_unit_army->Get(i).IsValid())
+			{
+				continue;
+			}
+
 			if(m_unit_army->Get(i)->IsEntrenched() || m_unit_army->Get(i)->IsEntrenching())
 			{
 				++numFortifiedUnits;
