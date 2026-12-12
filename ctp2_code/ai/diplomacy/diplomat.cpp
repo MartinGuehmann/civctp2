@@ -1348,17 +1348,24 @@ ai::Regard Diplomat::GetBaseRegard(const PLAYER_INDEX foreignerId) const
 	}
 	else if (!AgreementMatrix::s_agreements.HasAgreement(m_playerId, foreignerId, PROPOSAL_TREATY_PEACE))
 	{
-		// Without a peace treaty: cold war, but halfway to neutral between
-		// players that have never fought. At 300 even quiet neighbours (who
-		// lose regard for sharing a continent) stayed below the "neutral"
-		// test (above 300), so no AI offered peace and AIs never became
-		// friends, let alone allies (benchmark: no alliance or pact in 42
-		// games of 150 turns).
-		if (AgreementMatrix::s_agreements.TurnsSinceLastWar(m_playerId, foreignerId) == -1 &&
-			!AgreementMatrix::s_agreements.HasAgreement(m_playerId, foreignerId, PROPOSAL_TREATY_DECLARE_WAR))
-		{
-			return (COLDWAR_REGARD + NEUTRAL_REGARD) / 2;
-		}
+		// 2026-12-12: the "halfway to neutral between players that have
+		// never fought" bump below (78e8503b6) was benchmarked against
+		// "no AI ever offered peace, no alliance or pact in 42 games of
+		// 150 turns". Since then e6fff8de3 separately fixed a shared-
+		// diplomatic-state leak that had been making AIs wrongly refuse
+		// peace, shortened the continent grudge 50->20 turns, and sped up
+		// regard recovery (+3/turn to 200, plus a new quiet-recovery-
+		// without-peace-treaty bonus). Playtesting confirmed those are
+		// enough on their own: plain COLDWAR_REGARD restored here fixed
+		// "too much peace and not much slavery" in actual played games,
+		// at the cost of a slight tilt toward more war - accepted as the
+		// intended direction. Revert to the bump below if cold wars stop
+		// ever turning into anything again.
+		// if (AgreementMatrix::s_agreements.TurnsSinceLastWar(m_playerId, foreignerId) == -1 &&
+		//     !AgreementMatrix::s_agreements.HasAgreement(m_playerId, foreignerId, PROPOSAL_TREATY_DECLARE_WAR))
+		// {
+		// 	return (COLDWAR_REGARD + NEUTRAL_REGARD) / 2;
+		// }
 		return COLDWAR_REGARD;
 	}
 
