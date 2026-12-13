@@ -2375,11 +2375,6 @@ int SDLMessageHandler(void* userdata, SDL_Event* event)
 			default:
 				break;
 			} // end of switch (key)
-			// SDL may emit both KEYDOWN and TEXTINPUT. Let active text entry use
-			// its existing route so one physical digit cannot be dispatched twice.
-			if (SDL_IsTextInputActive() && wp >= '0' && wp <= '9') {
-				wp = '\0';
-			}
 			if (wp != '\0') {
 				ui_HandleKeypress(wp, 0);
 			}
@@ -2416,6 +2411,10 @@ int SDLMessageHandler(void* userdata, SDL_Event* event)
 		std::wstring_convert<std::codecvt_utf8<wchar_t>> converter;
 		std::wstring wide_str = converter.from_bytes(source);
 
+		// Unmodified digits 0-9 are already dispatched on SDL_KEYDOWN above.
+		if (!wide_str.empty() && wide_str[0] >= L'0' && wide_str[0] <= L'9') {
+			break;
+		}
 		ui_HandleKeypress(wide_str.c_str()[0], 0);
 
 		break;
