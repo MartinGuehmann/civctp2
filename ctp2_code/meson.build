@@ -214,6 +214,7 @@ main_sources = [
 	'gs/gameobj/Readiness.cpp',
 	'gs/gameobj/Regard.cpp',
 	'gs/gameobj/Replay.cpp',
+	'gs/gameobj/ReqEffectEvaluator.cpp',
 	'gs/gameobj/Resources.cpp',
 	'gs/gameobj/Sci.cpp',
 	'gs/gameobj/Score.cpp',

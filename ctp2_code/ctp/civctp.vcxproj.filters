@@ -686,6 +686,9 @@
     <ClCompile Include="..\gs\gameobj\Replay.cpp">
       <Filter>gs\gameobj</Filter>
     </ClCompile>
+    <ClCompile Include="..\gs\gameobj\ReqEffectEvaluator.cpp">
+      <Filter>gs\gameobj</Filter>
+    </ClCompile>
     <ClCompile Include="..\gs\gameobj\Resources.cpp">
       <Filter>gs\gameobj</Filter>
     </ClCompile>
@@ -2963,6 +2966,9 @@
       <Filter>gs\gameobj</Filter>
     </ClInclude>
     <ClInclude Include="..\gs\gameobj\Replay.h">
+      <Filter>gs\gameobj</Filter>
+    </ClInclude>
+    <ClInclude Include="..\gs\gameobj\ReqEffectEvaluator.h">
       <Filter>gs\gameobj</Filter>
     </ClInclude>
     <ClInclude Include="..\gs\gameobj\Resources.h">
