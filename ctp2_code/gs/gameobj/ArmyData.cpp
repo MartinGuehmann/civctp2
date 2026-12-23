@@ -11600,8 +11600,20 @@ bool ArmyData::DoLeaveOurLandsCheck(const MapPoint &newPos,
 		sint32 i;
 		for(i = 0; i < m_nElements; i++)
 		{
+			const UnitRecord *rec = m_array[i].GetDBRec();
+
+			// Unarmed civilian units (diplomats, settlers, ...) are not troops:
+			// entering with them must not trigger the stop-trespassing
+			// confirmation/violation. The other incursion tests also treat a
+			// lone civilian army as harmless (CheckEnteredCell uses IsCivilian;
+			// HasUnitsInOurTerritory uses attack/capture/ZOC/bombardment).
+			// (A standard-vision diplomat used to be counted here as a
+			// non-special unit.)
+			if(rec->GetCivilian() && m_array[i].GetAttack() <= 0.0)
+				continue;
+
 			if(m_array[i].GetAttack() > 0 ||
-			   m_array[i].GetDBRec()->GetVisionClassStandard())
+			   rec->GetVisionClassStandard())
 			{
 				atLeastOneNonSpecialUnit = true;
 			}
