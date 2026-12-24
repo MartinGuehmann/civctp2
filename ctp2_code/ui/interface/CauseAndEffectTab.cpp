@@ -653,8 +653,6 @@ m_detailsProductionGovBonusTotal(static_cast<ctp2_Static*>(aui_Ldl::GetObject(ld
 	"Production.InformationDetails.ProdGovBonus.Value"))),
 m_detailsProductionFranchiseBioLoss(static_cast<ctp2_Static*>(aui_Ldl::GetObject(ldlBlock,
 	"Production.InformationDetails.Enemy.Value"))),
-m_detailsProductionFranchises(static_cast<ctp2_Static*>(aui_Ldl::GetObject(ldlBlock,
-	"Production.InformationDetails.Franchises.Value"))),
 m_detailsProductionCrime(static_cast<ctp2_Static*>(aui_Ldl::GetObject(ldlBlock,
 	"Production.InformationDetails.Crime.Value"))),
 m_detailsProductionUnitUpkeep(static_cast<ctp2_Static*>(aui_Ldl::GetObject(ldlBlock,
@@ -820,7 +818,6 @@ m_summaryCommerceConversionsGold(static_cast<ctp2_Static*>(aui_Ldl::GetObject(ld
 	Assert(m_detailsProductionFranchises);
 	Assert(m_detailsProductionGovBonusTotal);
 	Assert(m_detailsProductionFranchiseBioLoss);
-	Assert(m_detailsProductionFranchises);
 	Assert(m_detailsProductionCrime);
 	Assert(m_detailsProductionUnitUpkeep);
 	Assert(m_detailsProductionPublicWorks);
