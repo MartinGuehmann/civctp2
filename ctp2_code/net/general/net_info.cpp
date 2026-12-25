@@ -38,6 +38,7 @@
 #include "Cell.h"
 
 #include "network.h"
+#include "ScienceManagementDialog.h"
 #include "net_info.h"
 #include "net_util.h"
 #include "net_action.h"
